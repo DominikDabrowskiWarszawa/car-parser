@@ -99,18 +99,6 @@
   },
   "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-8": {
     "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-8",
-    "title": "Mazda CX-5 2.5 e-SKYACTIV G Center-Line",
-    "price": 161200,
-    "year": 2026,
-    "brand": "Mazda",
-    "model": "CX 5",
-    "image": "https://ireland.apollo.olxcdn.com/v1/files/7va81tdgb46e1-OTOMOTOPL/image;s=644x461",
-    "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6IkQVK.html",
-    "is_new": false,
-    "price_history": []
-  },
-  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-9": {
-    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-9",
     "title": "Mazda CX-5",
     "price": 193900,
     "year": 2026,
@@ -121,8 +109,8 @@
     "is_new": false,
     "price_history": []
   },
-  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-10": {
-    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-10",
+  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-9": {
+    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-9",
     "title": "Mazda CX-5",
     "price": 201400,
     "year": 2026,
@@ -130,6 +118,18 @@
     "model": "CX 5",
     "image": "https://ireland.apollo.olxcdn.com/v1/files/vsyg6d2s34bb1-OTOMOTOPL/image;s=644x461",
     "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6IklK7.html",
+    "is_new": false,
+    "price_history": []
+  },
+  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-10": {
+    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-10",
+    "title": "Mazda CX-5 2.5 e-SKYACTIV G Center-Line",
+    "price": 161200,
+    "year": 2026,
+    "brand": "Mazda",
+    "model": "CX 5",
+    "image": "https://ireland.apollo.olxcdn.com/v1/files/7va81tdgb46e1-OTOMOTOPL/image;s=644x461",
+    "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6IkQVK.html",
     "is_new": false,
     "price_history": []
   },
