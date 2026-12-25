@@ -1,18 +1,6 @@
 {
   "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-0": {
     "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-0",
-    "title": "Mazda CX-5 2.5 e-SKYACTIV G Homura",
-    "price": 182400,
-    "year": 2026,
-    "brand": "Mazda",
-    "model": "CX 5",
-    "image": "https://ireland.apollo.olxcdn.com/v1/files/mht9a894q8043-OTOMOTOPL/image;s=644x461",
-    "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6ImKmq.html",
-    "is_new": false,
-    "price_history": []
-  },
-  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-1": {
-    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-1",
     "title": "Mazda CX-5 2.5 e-SKYACTIV G Center-Line",
     "price": 144900,
     "year": 2026,
@@ -24,6 +12,18 @@
     "price_history": [
       146900
     ]
+  },
+  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-1": {
+    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-1",
+    "title": "Mazda CX-5 2.5 e-SKYACTIV G Homura",
+    "price": 182400,
+    "year": 2026,
+    "brand": "Mazda",
+    "model": "CX 5",
+    "image": "https://ireland.apollo.olxcdn.com/v1/files/mht9a894q8043-OTOMOTOPL/image;s=644x461",
+    "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6ImKmq.html",
+    "is_new": false,
+    "price_history": []
   },
   "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-2": {
     "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-2",
@@ -308,24 +308,24 @@
   "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-25": {
     "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-25",
     "title": "Mazda CX-5 2.5 e-SKYACTIV G Homura",
-    "price": 186300,
-    "year": 2026,
-    "brand": "Mazda",
-    "model": "CX 5",
-    "image": "https://ireland.apollo.olxcdn.com/v1/files/ptn7ty9x25t-OTOMOTOPL/image;s=320x240",
-    "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6Imu5R.html",
-    "is_new": false,
-    "price_history": []
-  },
-  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-26": {
-    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-26",
-    "title": "Mazda CX-5 2.5 e-SKYACTIV G Homura",
     "price": 185300,
     "year": 2026,
     "brand": "Mazda",
     "model": "CX 5",
     "image": "https://ireland.apollo.olxcdn.com/v1/files/xh7pwjaisou41-OTOMOTOPL/image;s=320x240",
     "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6Imukp.html",
+    "is_new": false,
+    "price_history": []
+  },
+  "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-26": {
+    "url": "https://www.otomoto.pl/osobowe/mazda/cx-5/od-2026#offer-26",
+    "title": "Mazda CX-5 2.5 e-SKYACTIV G Homura",
+    "price": 186300,
+    "year": 2026,
+    "brand": "Mazda",
+    "model": "CX 5",
+    "image": "https://ireland.apollo.olxcdn.com/v1/files/ptn7ty9x25t-OTOMOTOPL/image;s=320x240",
+    "source_offer_url": "https://www.otomoto.pl/osobowe/oferta/mazda-cx-5-ID6Imu5R.html",
     "is_new": false,
     "price_history": []
   },
